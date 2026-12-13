@@ -235,6 +235,7 @@ exclude:
   - package-lock.json
   - _pages/about_einstein.md
   - assets/pdf/example_pdf.pdf
+  - assets/rendercv/
   - assets/json/resume.json
   - test/
   - purgecss.config.js
@@ -686,9 +687,7 @@ third_party_libraries:
 # Get external JSON data
 # -----------------------------------------------------------------------------
 
-jekyll_get_json:
-  - data: resume
-    json: assets/json/resume.json # it can also be an url
+jekyll_get_json: []
 
 jsonresume:
   - basics

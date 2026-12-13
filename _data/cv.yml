@@ -1,19 +1,23 @@
 cv:
   name: Zhuojun Gu
-  label: Postdoctoral researcher
   location: Copenhagen, Denmark
-  summary: Research in computational psychiatry, language-based assessment, and clinical AI.
   sections:
-    Education:
-      - institution: Lund University
-        location: Lund, Sweden
-        area: Psychology
-        studyType: PhD
-        end_date: 2025
-    Experience:
-      - company: IT University of Copenhagen
+    experience:
+      - company: VIRTU Research Group, Mental Health Center Copenhagen
+        position: Postdoctoral researcher
+        location: Copenhagen, Denmark
+        start_date: "2025"
+        end_date: present
+      - company: IT University of Copenhagen (NLPnorth)
         position: Guest researcher
         location: Copenhagen, Denmark
-    Interests:
-      - name: Computational psychiatry
-        keywords: "Natural language processing, psychometrics, clinical speech analysis, representation learning"
+        start_date: "2025-08"
+        end_date: present
+    education:
+      - institution: Lund University
+        area: Psychology
+        degree: PhD
+        location: Lund, Sweden
+        end_date: "2025"
+    research_interests:
+      - Computational psychiatry, language-based assessment, clinical speech analysis, psychometrics, and representation learning.
