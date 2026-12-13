@@ -4,9 +4,9 @@ Personal academic site built with [al-folio](https://github.com/alshedivat/al-fo
 
 ## Website
 
-https://moomoofarm1.github.io/zhuojungu.github.io/
+https://zhuojungu.github.io/
 
-The repository is a project site, not a user/organization root site. Its Jekyll hostname is configured as `https://moomoofarm1.github.io` and its base URL as `/zhuojungu.github.io`. To use `https://zhuojungu.github.io/` in the future, the repository must be owned by a user or organization named `zhuojungu`; change both settings after a transfer.
+The intended repository is `zhuojungu/zhuojungu.github.io`, an organization root site. Jekyll is configured for this final hostname and an empty base URL. If the repository is still owned by `moomoofarm1`, transfer it to the `zhuojungu` organization before enabling and deploying Pages. After the transfer, confirm that the repository is public and that Pages uses GitHub Actions.
 
 ## Deploy
 
